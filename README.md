@@ -1,16 +1,17 @@
-## Hi there 👋
+# Priyavarathan
 
-<!--
-**Itsvarathan/Itsvarathan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-stack web developer | E-commerce specialist**
 
-Here are some ideas to get you started:
+I build web and mobile experiences with React, JavaScript and Kotlin, using Supabase and Firebase.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technologies
+
+**Web:** React, JavaScript | **Mobile:** Kotlin | **Services:** Supabase, Firebase
+
+## Featured project
+
+[GuardVarX](https://github.com/Itsvarathan/GuardVarX) is an Android mesh communication project written primarily in Kotlin.
+
+## Connect
+
+[Website](https://itsvarathan.in)
