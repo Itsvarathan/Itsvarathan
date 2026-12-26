@@ -1,18 +1,34 @@
-# Priyavarathan
+<a href="https://itsvarathan.in/"><img width="100%" alt="Priyavarathan — Full-stack developer" src="https://capsule-render.vercel.app/api?type=waving&color=0:101B42,55:3546AD,100:08B8CE&height=195&section=header&text=Priyavarathan&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=FULL-STACK%20DEVELOPER%20%20%2F%20%20WEB%20%2B%20MOBILE&descSize=15&descAlignY=57" /></a>
 
-**Full-stack developer · E-commerce specialist** | Web · Mobile · Cloud
+<p align="center">
+  <a href="https://itsvarathan.in/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-3546AD?style=for-the-badge" /></a>
+  <a href="https://github.com/Itsvarathan/GuardVarX"><img alt="Explore GuardVarX" src="https://img.shields.io/badge/GuardVarX-101B42?style=for-the-badge&logo=github" /></a>
+  <a href="mailto:priyavarathan001@gmail.com"><img alt="Email me" src="https://img.shields.io/badge/Email_me-087F91?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-itsvarathan.in-7C3AED?style=for-the-badge)](https://itsvarathan.in)
-## Building from interface to infrastructure
-I build web and mobile experiences, connecting frontend interfaces with backend services and cloud platforms.
-## Tech stack
-### Languages & web
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-### Backend, data & cloud
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=black) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonwebservices&logoColor=black)
-### Mobile & tools
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-## Featured project
-**[GuardVarX](https://github.com/Itsvarathan/GuardVarX)** — an Android mesh communication project written primarily in Kotlin.
+I build **e-commerce storefronts and mobile apps**. My favorite engineering problem is keeping people connected when the network gets unreliable.
+
+## Selected work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<sub>01 &nbsp; / &nbsp; ANDROID · KOTLIN</sub>
+<h3><a href="https://github.com/Itsvarathan/GuardVarX">GuardVarX ↗</a></h3>
+How can an SOS travel without mobile data? I’m exploring how nearby Android phones can relay messages over Bluetooth and Wi-Fi Direct.
+</td>
+<td width="50%" valign="top">
+<sub>02 &nbsp; / &nbsp; FLUTTER · NODE.JS</sub>
+<h3>ChatVarX</h3>
+A messaging app I published on Google Play. Friends can connect by username, share moments and switch from text to live voice rooms.
+</td>
+</tr>
+</table>
+
+## Tools I work with
+
+<img alt="TypeScript, React, Flutter, Kotlin, Node.js, Firebase, Supabase, AWS and Git" src="https://skillicons.dev/icons?i=ts,react,flutter,kotlin,nodejs,firebase,supabase,aws,git&theme=dark" />
+
+---
+
+**Have a project in mind?** &nbsp; [View my portfolio](https://itsvarathan.in/) &nbsp; · &nbsp; [Get in touch](mailto:priyavarathan001@gmail.com)
