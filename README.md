@@ -2,30 +2,48 @@
 
 <p align="center"><b><a href="https://itsvarathan.in/">Portfolio ↗</a> &nbsp; · &nbsp; <a href="#project-index">Project index</a> &nbsp; · &nbsp; <a href="mailto:priyavarathan001@gmail.com">Email me</a></b></p>
 
-I build messaging apps and e-commerce sites. Two of my projects tackle the same question from opposite ends of the network. **How do you keep people connected?**
+I’m Priyavarathan, founder of **ASPIRINE TECH**. I build mobile apps and web tools for clients and for my own team. My work on messaging spans live voice rooms and offline SOS relays.
 
 ## Featured projects
 
-<table><tr>
-<td width="50%" valign="top">
-<sub>01 &nbsp; / &nbsp; REAL-TIME MESSAGING</sub>
+<table>
+<tr><td width="50%" valign="top">
+<sub>01 &nbsp; / &nbsp; LIVE ON GOOGLE PLAY</sub>
 <h3>ChatVarX</h3>
-Friends find each other by username, share moments and move from text chat to live voice rooms. I published the Android app on Google Play.
-<p><br><code>Flutter</code> <code>Node.js</code> <code>Socket.IO</code></p>
-<a href="https://github.com/mankathau1/ChatVarX-App">View web project ↗</a>
+<p>Find friends by username, share moments and switch from text chat to live voice rooms.</p>
+<sub><a href="https://github.com/mankathau1/ChatVarX-App">Web project ↗</a> · Flutter · Node.js</sub>
 </td>
 <td width="50%" valign="top">
-<sub>02 &nbsp; / &nbsp; OFFLINE NETWORKS</sub>
+<sub>02 &nbsp; / &nbsp; ANDROID PROTOTYPE</sub>
 <h3>GuardVarX</h3>
-When mobile data drops out, can nearby phones carry an SOS? I’m testing how messages can hop between devices over Bluetooth and Wi-Fi Direct.
-<p><br><code>Kotlin</code> <code>Dart</code> <code>Android</code></p>
-<a href="https://github.com/Itsvarathan/GuardVarX">Kotlin ↗</a> &nbsp; <a href="https://github.com/mankathau1/GuardVarX">Dart ↗</a>
-</td></tr></table>
-
-### Main research project
-
-**Differential Area Analysis for Ransomware**  
-For my MCA project, I studied how changing a file’s header affects ransomware detection. I compared entropy across multiple file fragments and tested logistic regression with adaptive thresholds.
+<p>Exploring how nearby phones can relay an SOS over Bluetooth and Wi-Fi Direct when mobile data drops out.</p>
+<sub><a href="https://github.com/Itsvarathan/GuardVarX">Kotlin ↗</a> · <a href="https://github.com/mankathau1/GuardVarX">Dart ↗</a></sub>
+</td></tr>
+<tr><td width="50%" valign="top">
+<sub>03 &nbsp; / &nbsp; CLIENT APP · IN DESIGN</sub>
+<h3>ASPIRINE ONE</h3>
+<p>A mobile workspace where clients can explore services, request quotes and book a consultation.</p>
+<sub>Flutter · UI design</sub>
+</td>
+<td width="50%" valign="top">
+<sub>04 &nbsp; / &nbsp; DOCUMENT TOOLS · IN DEVELOPMENT</sub>
+<h3>DocVarX</h3>
+<p>An offline-first scanner for turning paper documents into searchable PDFs on a phone.</p>
+<sub>Flutter · OCR · SQLite</sub>
+</td></tr>
+<tr><td width="50%" valign="top">
+<sub>05 &nbsp; / &nbsp; BUSINESS SOFTWARE · IN DEVELOPMENT</sub>
+<h3>ASPIRINE Platform</h3>
+<p>An internal tool for managing hiring, from preparing offer letters to creating employee ID cards.</p>
+<sub>Web · HR workflows</sub>
+</td>
+<td width="50%" valign="top">
+<sub>06 &nbsp; / &nbsp; MCA RESEARCH</sub>
+<h3>DAA</h3>
+<p>I studied how changes to file headers affect ransomware detection by comparing entropy across file fragments.</p>
+<sub>Differential Area Analysis · ML</sub>
+</td></tr>
+</table>
 
 ## Project index
 
