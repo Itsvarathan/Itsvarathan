@@ -1,4 +1,4 @@
-![Priyavarathan • Partner at ASPIRINE TECH](./profile-header.svg)
+![Priyavarathan](./profile-header.svg)
 
 [![Business enquiry](https://img.shields.io/badge/Business_enquiry-1455B8?style=for-the-badge)](mailto:priyavarathan001@gmail.com?subject=ASPIRINE%20TECH%20project%20enquiry) [![Google Play](https://img.shields.io/badge/Google_Play-11665B?style=for-the-badge)](https://play.google.com/store/apps/developer?id=MrVarxx) [![YouTube](https://img.shields.io/badge/YouTube-203757?style=for-the-badge)](https://www.youtube.com/@Itsvarathan) [![Instagram](https://img.shields.io/badge/Instagram-413587?style=for-the-badge)](https://www.instagram.com/itsvarathan/)
 
