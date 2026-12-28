@@ -2,9 +2,9 @@
 
 [![Business enquiry](https://img.shields.io/badge/Business_enquiry-1455B8?style=for-the-badge)](mailto:priyavarathan001@gmail.com?subject=ASPIRINE%20TECH%20project%20enquiry) [![Google Play](https://img.shields.io/badge/Google_Play-11665B?style=for-the-badge)](https://play.google.com/store/apps/developer?id=MrVarxx) [![YouTube](https://img.shields.io/badge/YouTube-203757?style=for-the-badge)](https://www.youtube.com/@Itsvarathan) [![Instagram](https://img.shields.io/badge/Instagram-413587?style=for-the-badge)](https://www.instagram.com/itsvarathan/)
 
-I’m **Priyavarathan**, a partner and full-stack developer at **ASPIRINE TECH**. I build apps for two very different situations — a live call between friends and a message that needs to travel without mobile data.
+I'm **Priyavarathan**, a partner and full-stack developer at **ASPIRINE TECH**. I build mobile and web products, from interface to backend and cloud.
 
-**At ASPIRINE TECH** we design interfaces, build mobile apps and e-commerce sites, and connect them to backend APIs. [Discuss a project ↗](mailto:priyavarathan001@gmail.com?subject=ASPIRINE%20TECH%20project%20enquiry)
+From social apps and offline-first safety to business tools and research, I explore ideas through real projects. [Discuss a project](mailto:priyavarathan001@gmail.com?subject=Project%20enquiry)
 
 ## Featured projects
 
@@ -53,13 +53,11 @@ I’m **Priyavarathan**, a partner and full-stack developer at **ASPIRINE TECH**
 </td></tr>
 </table>
 
-<details>
-<summary><b>ChatVarX · Screenshots from Google Play</b></summary>
+### ChatVarX in action
 
 <img src="https://play-lh.googleusercontent.com/wuNYEHj7LDl2lemQGzIw314X3mwpWzoKhetvfu29_X_PJtL-QOTamOeJqNB9I-aJ3NUCMYm82e_zT21258148g=w526-h296-rw" width="30%" alt="ChatVarX screenshot 1"/> <img src="https://play-lh.googleusercontent.com/39PGGHWh5KVMK-D3qmGsSWNRmZYyqAnUxdi5dutI1Sl8i_9RN0ebOW-5S2k5k27gjtaT2ORl1fxpu3HjZZwVcXQ=w526-h296-rw" width="30%" alt="ChatVarX screenshot 2"/> <img src="https://play-lh.googleusercontent.com/T6p18UzSxksGqf7hLtBRORL6J3VdLO8GQc5v5_cm1XSX-uIwSdiafjXw9qQwfUJz7UDqaJzEt4Ny2hfaQI21lA=w526-h296-rw" width="30%" alt="ChatVarX screenshot 3"/>
 
 [View all screenshots](https://play.google.com/store/apps/details?id=com.chatvarx.chatvarx_apps)
-</details>
 
 ## Project index
 
@@ -81,8 +79,7 @@ I’m **Priyavarathan**, a partner and full-stack developer at **ASPIRINE TECH**
 
 ![Development tools](https://skillicons.dev/icons?i=react,ts,tailwind,nodejs,express,py,flutter,kotlin,dart,mongodb,firebase,supabase,aws,cloudflare,figma,blender,unity,godot,git,androidstudio,vscode&perline=7)
 
-<details>
-<summary>Skills by area</summary>
+### Across the stack
 
 | Area | Tools |
 | --- | --- |
@@ -94,7 +91,6 @@ I’m **Priyavarathan**, a partner and full-stack developer at **ASPIRINE TECH**
 | Design | Figma, Blender |
 | Game development | Unity, Godot |
 | Development tools | Git, Android Studio, VS Code |
-</details>
 
 ## GitHub activity
 
@@ -102,10 +98,8 @@ I’m **Priyavarathan**, a partner and full-stack developer at **ASPIRINE TECH**
 
 [GuardVarX repository activity](https://github.com/Itsvarathan/GuardVarX/pulse) · [GuardVarX](https://github.com/Itsvarathan/GuardVarX) · Kotlin 96.9% / HTML 3.1% (26 Dec 2026) · [Public repositories](https://github.com/Itsvarathan?tab=repositories)
 
-![Profile views](https://komarev.com/ghpvc/?username=Itsvarathan&color=1565d8&style=flat-square)
+## Let's build
 
-![Streak](https://streak-stats.demolab.com/?user=Itsvarathan&theme=tokyonight)
+Have an idea for a mobile app or web product? Let's discuss it.
 
-<img width="49%" alt="GitHub statistics" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Itsvarathan&theme=tokyonight"/> <img width="49%" alt="Languages" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Itsvarathan&theme=tokyonight"/>
-
-![Activity graph](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Itsvarathan&theme=tokyonight)
+[Start a conversation](mailto:priyavarathan001@gmail.com?subject=Project%20enquiry)
